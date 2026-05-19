@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='UTF-8'>
+<title>Cross-Platform Testing Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+.container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+h1 { color: #333; border-bottom: 2px solid #4CAF50; padding-bottom: 10px; }
+.summary { background: #e3f2fd; padding: 15px; border-radius: 5px; margin: 20px 0; }
+.test-card { border: 1px solid #ddd; margin: 15px 0; padding: 15px; border-radius: 5px; }
+.success { border-left: 5px solid #4CAF50; }
+.failed { border-left: 5px solid #f44336; }
+.error { color: #f44336; font-weight: bold; }
+.warning { color: #ff9800; }
+.screenshots { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.screenshots img { max-width: 300px; border: 1px solid #ddd; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #4CAF50; color: white; }
+</style>
+</head>
+<body>
+<div class='container'>
+<h1>Cross-Platform Web Application Testing Report</h1>
+<p><strong>Report Date:</strong> 19.05.2026 15:19:17</p>
+<div class='summary'>
+<h2>Summary</h2>
+<p>Successful: 2</p>
+<p>Failed: 2</p>
+<p>Total Tests: 4</p>
+</div>
+<h2>Test Results by OS and Browser</h2>
+<div class='test-card success'>
+<h3>Windows 11 - chrome</h3>
+<p><strong>Time:</strong> 2026-05-19T15:18:53.9625962</p>
+<p><strong>Page Title:</strong> Google</p>
+<p><strong>Status:</strong> SUCCESS</p>
+<div class='warning'>Warnings:<ul><li>Missing elements: nav</li><li>Missing elements: main</li><li>Missing elements: footer</li></ul></div>
+<h4>Responsiveness:</h4>
+<table>
+<tr><th>Screen Width</th><th>Result</th></tr>
+<tr><td>1024px</td><td>OK OK</td></tr>
+<tr><td>375px</td><td>OK OK</td></tr>
+<tr><td>768px</td><td>OK OK</td></tr>
+<tr><td>1440px</td><td>OK OK</td></tr>
+<tr><td>1920px</td><td>OK OK</td></tr>
+</table>
+<h4>Screenshots:</h4>
+<div class='screenshots'>
+<div><img src='../test-reports/screenshots/Windows 11/chrome/initial_load_15-18-59.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Windows 11/chrome/initial_load_15-18-59.png</small></div>
+<div><img src='../test-reports/screenshots/Windows 11/chrome/responsive_375_15-19-01.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Windows 11/chrome/responsive_375_15-19-01.png</small></div>
+<div><img src='../test-reports/screenshots/Windows 11/chrome/responsive_768_15-19-02.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Windows 11/chrome/responsive_768_15-19-02.png</small></div>
+<div><img src='../test-reports/screenshots/Windows 11/chrome/responsive_1024_15-19-03.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Windows 11/chrome/responsive_1024_15-19-03.png</small></div>
+<div><img src='../test-reports/screenshots/Windows 11/chrome/responsive_1440_15-19-04.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Windows 11/chrome/responsive_1440_15-19-04.png</small></div>
+<div><img src='../test-reports/screenshots/Windows 11/chrome/responsive_1920_15-19-05.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Windows 11/chrome/responsive_1920_15-19-05.png</small></div>
+</div>
+</div>
+<div class='test-card failed'>
+<h3>macOS Sonoma - firefox</h3>
+<p><strong>Time:</strong> 2026-05-19T15:19:05.8375749</p>
+<p><strong>Page Title:</strong> </p>
+<p><strong>Status:</strong> FAILED</p>
+<div class='error'>Errors:<ul><li>Exception: Could not start a new session. Response code 500. Message: Expected browser binary location, but unable to find binary in default location, no 'moz:firefoxOptions.binary' capability provided, and no binary flag set on the command line 
+Host info: host: 'POPIK', ip: '172.20.10.13'
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [null, newSession {capabilities=[Capabilities {acceptInsecureCerts: true, browserName: firefox, moz:debuggerAddress: true, moz:firefoxOptions: {prefs: {general.useragent.override: Mozilla/5.0 (Macintosh; Int...}}}]}]</li></ul></div>
+<h4>Responsiveness:</h4>
+<table>
+<tr><th>Screen Width</th><th>Result</th></tr>
+</table>
+</div>
+<div class='test-card success'>
+<h3>Ubuntu 22.04 - chrome</h3>
+<p><strong>Time:</strong> 2026-05-19T15:19:06.449694</p>
+<p><strong>Page Title:</strong> Google</p>
+<p><strong>Status:</strong> SUCCESS</p>
+<div class='warning'>Warnings:<ul><li>Missing elements: nav</li><li>Missing elements: main</li><li>Missing elements: footer</li></ul></div>
+<h4>Responsiveness:</h4>
+<table>
+<tr><th>Screen Width</th><th>Result</th></tr>
+<tr><td>1024px</td><td>OK OK</td></tr>
+<tr><td>375px</td><td>OK OK</td></tr>
+<tr><td>768px</td><td>OK OK</td></tr>
+<tr><td>1440px</td><td>OK OK</td></tr>
+<tr><td>1920px</td><td>OK OK</td></tr>
+</table>
+<h4>Screenshots:</h4>
+<div class='screenshots'>
+<div><img src='../test-reports/screenshots/Ubuntu 22.04/chrome/initial_load_15-19-10.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Ubuntu 22.04/chrome/initial_load_15-19-10.png</small></div>
+<div><img src='../test-reports/screenshots/Ubuntu 22.04/chrome/responsive_375_15-19-12.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Ubuntu 22.04/chrome/responsive_375_15-19-12.png</small></div>
+<div><img src='../test-reports/screenshots/Ubuntu 22.04/chrome/responsive_768_15-19-13.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Ubuntu 22.04/chrome/responsive_768_15-19-13.png</small></div>
+<div><img src='../test-reports/screenshots/Ubuntu 22.04/chrome/responsive_1024_15-19-14.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Ubuntu 22.04/chrome/responsive_1024_15-19-14.png</small></div>
+<div><img src='../test-reports/screenshots/Ubuntu 22.04/chrome/responsive_1440_15-19-15.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Ubuntu 22.04/chrome/responsive_1440_15-19-15.png</small></div>
+<div><img src='../test-reports/screenshots/Ubuntu 22.04/chrome/responsive_1920_15-19-16.png' alt='Screenshot' style='max-width:300px'><br><small>test-reports/screenshots/Ubuntu 22.04/chrome/responsive_1920_15-19-16.png</small></div>
+</div>
+</div>
+<div class='test-card failed'>
+<h3>Windows 11 - edge</h3>
+<p><strong>Time:</strong> 2026-05-19T15:19:17.0007775</p>
+<p><strong>Page Title:</strong> </p>
+<p><strong>Status:</strong> FAILED</p>
+<div class='error'>Errors:<ul><li>Exception: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net</li></ul></div>
+<h4>Responsiveness:</h4>
+<table>
+<tr><th>Screen Width</th><th>Result</th></tr>
+</table>
+</div>
+<h2>Recommendations</h2>
+<ul>
+<li>Use relative units (rem, vw, %) instead of fixed pixels</li>
+<li>Add CSS media queries for different resolutions</li>
+<li>Test navigation on mobile devices</li>
+<li>Optimize images for different screen sizes</li>
+</ul>
+</div>
+</body>
+</html>
